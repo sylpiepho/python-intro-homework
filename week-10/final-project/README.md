@@ -82,7 +82,7 @@ python main.py
 
 \- A REST Countries API key
 
-export RESTCOUNTRIES\_API\_KEY="rc\_live\_bf050dfda73e4db9b8b5fc198514c475"
+export RESTCOUNTRIES_API_KEY="YOUR_API_KEY_HERE"
 
 
 
