@@ -146,7 +146,7 @@ def main():
             break
 
         else:
-            print("Invalid option. Please choose 1, 2, 3, 4, or 4.")
+            print("Invalid option. Please choose 1, 2, 3, 4, or 5.")
 
 
 if __name__ == "__main__":
