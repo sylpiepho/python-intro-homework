@@ -1,18 +1,18 @@
 
 
-\# Country Explorer CLI
+# Country Explorer CLI
 
 
 
-\## Project Description
+## Project Description
 
 Country Explorer is a command-line application that retrieves country information from the REST Countries API.
 
 
 
-\## API Used
+## API Used
 
-\[REST Countries API](https://restcountries.com/)
+[REST Countries API](https://restcountries.com/)
 
 
 
@@ -20,15 +20,15 @@ The application retrieves country names, capitals, regions, and populations.
 
 
 
-\## Installation
+## Installation
 
 
 
-1\. Clone the repository.
+1. Clone the repository.
 
-2\. Navigate to the `week-10/final-project` directory.
+2. Navigate to the `week-10/final-project` directory.
 
-3\. Install the required packages:
+3. Install the required packages:
 
 
 
@@ -40,11 +40,16 @@ pip install -r requirements.txt
 
 
 
-4\. Set your REST Countries API key as an environment variable named `RESTCOUNTRIES\_API\_KEY`.
+4. Set your REST Countries API key as an environment variable named `RESTCOUNTRIES_API_KEY`.
+
+For Git Bash:
+
+```bash
+export RESTCOUNTRIES_API_KEY="YOUR_API_KEY_HERE"
 
 
 
-\## Running the Program
+## Running the Program
 
 
 
@@ -60,29 +65,31 @@ python main.py
 
 
 
-\## CLI Features
+## CLI Features
 
 
 
-\- View all loaded countries.
+- View all loaded countries.
 
-\- Search for a country by name.
+- Search for a country by name.
 
-\- Filter countries by region.
+- Filter countries by region.
 
-\- Handle invalid menu choices with helpful messages.
+- Handle invalid menu choices with helpful messages.
+
+- Generate a population chart comparing world regions.
 
 
+## Requirements
 
-\## Requirements
+- Python 3
 
-\- Python 3
+- requests
 
-\- requests
+- matplotlib
 
-\- A REST Countries API key
+- A REST Countries API key 
 
-export RESTCOUNTRIES_API_KEY="YOUR_API_KEY_HERE"
 
 ## Visualization
 
