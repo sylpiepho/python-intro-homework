@@ -84,5 +84,14 @@ python main.py
 
 export RESTCOUNTRIES_API_KEY="YOUR_API_KEY_HERE"
 
+## Visualization
+
+The bar chart answers the question: Which world regions have the largest combined population?
+
+The chart groups countries by region and adds their population values to calculate a total for each region. It displays the results in billions.
+
+The main takeaway is that Asia has the largest combined population, followed by Africa and the Americas.
+
+I chose a bar chart because it makes comparing population totals across different regions straightforward and easy to understand.
 
 
