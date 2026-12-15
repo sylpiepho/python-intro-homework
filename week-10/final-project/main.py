@@ -1,6 +1,6 @@
 import os
 import requests
-
+from visualization import create_region_population_chart
 
 API_URL = "https://api.restcountries.com/countries/v5?response_fields=names.common,capitals,region,population"
 
@@ -113,8 +113,9 @@ def main():
         print("2. Search by name")
         print("3. Filter by region")
         print("4. Quit")
+        print("5. Generate population chart")
 
-        choice = input("Choose an option (1-4): ")
+        choice = input("Choose an option (1-5): ")
 
         if choice == "1":
             display_countries(countries)
@@ -137,12 +138,15 @@ def main():
             else:
                 print("No countries found in that region.")
 
+        elif choice == "5":
+            create_region_population_chart(countries)
+
         elif choice == "4":
             print("Goodbye!")
             break
 
         else:
-            print("Invalid option. Please choose 1, 2, 3, or 4.")
+            print("Invalid option. Please choose 1, 2, 3, 4, or 4.")
 
 
 if __name__ == "__main__":
