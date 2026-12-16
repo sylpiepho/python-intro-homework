@@ -102,3 +102,7 @@ The main takeaway is that Asia has the largest combined population, followed by 
 I chose a bar chart because it makes comparing population totals across different regions straightforward and easy to understand.
 
 
+
+## Video Demonstration
+
+Watch the Country Explorer CLI project demonstration: [Country Explorer CLI — Video Demo](https://youtu.be/un_60nKrRRA)
